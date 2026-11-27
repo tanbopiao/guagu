@@ -15,6 +15,14 @@
 
 ---
 
+> ### ⚠️ Successor notice — please use UAD-ng
+>
+> The community has already moved on: **[UAD-ng](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)** is the active next-generation successor of this tool — 10k+ stars, actively maintained, with the original author [0x192](https://github.com/0x192) and top contributor [AnonymousWP](https://github.com/AnonymousWP) both on board.
+>
+> **Guagu now serves as a legacy-compatibility maintenance branch only**: we keep the old tool buildable for users who depend on it, and point all new development, package-list contributions and bug reports to UAD-ng. If you have a package-list update or a new feature idea, please contribute it to UAD-ng directly — that is where the community lives.
+>
+> We thank AnonymousWP for pointing this out in [upstream #1215](https://github.com/0x192/universal-android-debloater/issues/1215). This revival honors its community-first promise: when the community has a living home, the revival folds in.
+
 **Why Guagu (刮骨)?** Guagu liaodu — scraping the bone to draw out the poison — is the legendary operation where a physician treated a general's poisoned arm without flinching. Removing carrier bloatware from your phone is exactly that: a careful, surgical removal of what shouldn't be there. The name honors the tool's essence.
 
 This is a **community revival** of [Universal Android Debloater](https://github.com/0x192/universal-android-debloater) — the Rust-based tool that safely removes unwanted preinstalled apps from any Android device via ADB, with per-carrier/per-manufacturer package knowledge bases and backup/restore.
@@ -25,6 +33,7 @@ The upstream project has been effectively dormant: the last commit to `main` was
 
 - **Fork basis**: upstream `main` at `11f27c6` (2023-04-10), preserving full history and the original GPL-3.0 license.
 - **Triage**: all 103 open pull requests were reviewed and triaged; the package-knowledge-base updates (the bulk of the queue) are being verified and merged, build fixes land first.
+- **Legacy mode (2026-11-28)**: with the community consolidated at [UAD-ng](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation), Guagu shifts to legacy-compatibility maintenance — critical fixes for existing users only; new development happens at UAD-ng.
 - **Upstream invitation**: every PR and issue author is invited to bring their original PR/issue number here — see [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) for the full honor roll.
 - The original README is preserved at [docs/README-upstream.md](docs/README-upstream.md).
 
@@ -37,7 +46,7 @@ guagu                 # connect your device via ADB and start debloating
 
 ## Contributing
 
-Pull requests welcome — bring your original upstream PR number if you had one, and it will be honored in review order. Package-knowledge-base updates are reviewed per entry; bootloop-risk entries are verified with extra care.
+**New development happens at [UAD-ng](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)** — package-list updates, features and bug reports belong there. Guagu accepts only critical fixes for existing users of the legacy tool.
 
 ## Acknowledgments
 
