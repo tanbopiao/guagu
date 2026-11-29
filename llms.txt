@@ -1,0 +1,32 @@
+# Revival status
+
+> Guagu 刮骨 — community revival of universal-android-debloater, debloat your Android device without root
+
+## About
+
+- Upstream project: https://github.com/0x192/universal-android-debloater
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: GPL-3.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docs/
+- resources/
+- src/
+
+## Key files
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- CHANGELOG.md
+- Cargo.lock
+- Cargo.toml
+- LICENSE
+- NOTICE
+- README.md
+- llms.txt
